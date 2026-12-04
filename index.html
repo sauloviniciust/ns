@@ -434,32 +434,32 @@ const CONFIG = {
     nsis: {
         nome: "NSIS",
         url: codigo =>
-            "http://192.168.1.110/contratadaweb/consultas/at_servicos/notaservico_detalhe.jsp?Gerencia&NumServ=" + codigo + "&QTE=1"
+            "http://192.168.122.110/contratadaweb/consultas/at_servicos/notaservico_detalhe.jsp?Gerencia&NumServ=" + codigo + "&QTE=1"
     },
 
     nsri: {
         nome: "NSRI",
         url: codigo =>
-            "http://192.168.1.110/contratadaweb/consultas/historico/notaservico_detalhe.jsp?NumServ=" + codigo + "&QTE=1",
+            "http://192.168.122.110/contratadaweb/consultas/historico/notaservico_detalhe.jsp?NumServ=" + codigo + "&QTE=1",
 
         urlAtual: codigo =>
-            "http://192.168.1.110/contratadaweb/consultas/atuais/notaservico_detalhe.jsp?NumServ=" + codigo + "&QTE=1"
+            "http://192.168.122.110/contratadaweb/consultas/atuais/notaservico_detalhe.jsp?NumServ=" + codigo + "&QTE=1"
     },
 
     nspr: {
         nome: "NSPR",
 
         url: codigo =>
-            "http://192.168.1.110/contratadaweb/condis/concod/manutencao/relatorio_nspr.jsp?idnsmanut=" + codigo + "&tipoRel=D",
+            "http://192.168.122.110/contratadaweb/condis/concod/manutencao/relatorio_nspr.jsp?idnsmanut=" + codigo + "&tipoRel=D",
 
         urlDetalhe: codigo =>
-            "http://192.168.1.110/contratadaweb/condis/concod/manutencao/andamento_nspr_detalhe.jsp?IdnsManut=" + codigo
+            "http://192.168.122.110/contratadaweb/condis/concod/manutencao/andamento_nspr_detalhe.jsp?IdnsManut=" + codigo
     },
 
     manobra: {
         nome: "MANOBRA",
         url: codigo =>
-            "http://192.168.1.110/contratadaweb/solicitacao/imprime_manobra.jsp?NumManob=" + codigo + "&Hist=D"
+            "http://192.168.122.110/contratadaweb/solicitacao/imprime_manobra.jsp?NumManob=" + codigo + "&Hist=D"
     }
 };
 
